@@ -12,6 +12,6 @@
     <NoWarn>$(NoWarn);CS1591</NoWarn>
     <InvariantGlobalization>true</InvariantGlobalization>
     <Authors>Mert Türkoğlu</Authors>
-    <RepositoryUrl>https://github.com/tw4/dotnet-rag-eval</RepositoryUrl>
+    <RepositoryUrl>https://github.com/mert-turkoglu/dotnet-rag-eval</RepositoryUrl>
   </PropertyGroup>
 </Project>
